@@ -1,0 +1,10 @@
+Una plataforma tecnológica que promueve participación ciudadana 
+necesita una base de datos para organizar la información y permitir
+consultas claras.La autenticación de usuarios es fundamental para gara-
+ntizar que solo personas autorizadas accedan a funciones sensibles.
+Esto protege la privacidad y evita que datos importantes sean manipulados
+sin control. La trazabilidad permite saber quién hizo un cambio y cuándo,
+lo que fortalece la responsabilidad en el proceso. Además, la protección
+de información sensible asegura que la comunidad confíe en la plataforma.
+Sin estas medidas, existiría el riesgo de exposición de datos privados o 
+de alteración de registros.
